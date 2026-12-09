@@ -44,5 +44,5 @@
 <circle cx="552.0" cy="400.0" r="17" fill="#2864B4" stroke="#fff" stroke-width="3"/><text x="552.0" y="400.5" fill="#fff" font-size="18" font-weight="700" text-anchor="middle" dominant-baseline="central">7</text>
 <g transform="translate(449.9,193.5) rotate(216.0)"><rect x="-27" y="-6" width="54" height="12" rx="5" fill="#1D2B33" stroke="#fff" stroke-width="2.5"/><circle cx="-14" cy="-6.5" r="3.6" fill="#A8DDE3" stroke="#1D2B33" stroke-width="1.6"/></g>
 <circle cx="473.4" cy="161.2" r="17" fill="#1E828C" stroke="#fff" stroke-width="3"/><text x="473.4" y="161.7" fill="#fff" font-size="18" font-weight="700" text-anchor="middle" dominant-baseline="central">8</text>
-<circle cx="300" cy="400" r="19" fill="#0F8F99" stroke="#fff" stroke-width="3"/><path d="M297.4,390 h5.2 v9 h5.4 L300,410 L292,399 h5.4Z" fill="#fff"/>
+<circle cx="300" cy="400" r="19" fill="#002FA7" stroke="#fff" stroke-width="3"/><path d="M297.4,390 h5.2 v9 h5.4 L300,410 L292,399 h5.4Z" fill="#fff"/>
 </svg>
